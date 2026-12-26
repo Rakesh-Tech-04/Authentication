@@ -4,7 +4,7 @@ import { GoogleOAuthProvider } from '@react-oauth/google'
 
 function App() {
   return (
-    <GoogleOAuthProvider clientId="856785966649-1illq8blscsoens5up9buubffe5guobh.apps.googleusercontent.com">
+    <GoogleOAuthProvider clientId="client_id">
       <UserContextProvider>
         <Outlet />
       </UserContextProvider>
